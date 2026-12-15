@@ -14,7 +14,7 @@
     "require": {
         "php": ">=8.0",
         "frootbox/config": "^0.0.9 || ^1.0",
-        "phpmailer/phpmailer": "6.6.*",
+        "phpmailer/phpmailer": "^6.12 || ^7",
         "ext-curl": "*"
     },
     "autoload": {
